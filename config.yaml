@@ -1,0 +1,20 @@
+snmp:
+  listen_address: "0.0.0.0"
+  listen_port: 10162
+
+v2c:
+  communities:
+    - "public"
+    - "private"
+
+v3:
+  users:
+    - username: "user1"
+      auth_key: "authpass1"
+      auth_protocol: "SHA" # Options: MD5, SHA, SHA224, SHA256, SHA384, SHA512
+      priv_key: "privpass1"
+      priv_protocol: "AES" # Options: DES, AES, AES192, AES256, 3DES
+
+kafka:
+  bootstrap_servers: "192.168.102.116:9092"
+  topic: "snmp_trap"
